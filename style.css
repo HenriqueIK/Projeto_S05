@@ -1,0 +1,549 @@
+:root {
+  --cor-click: #126ae2; /* Click */
+  --cor-sombra: #0a599b; /* Azul Escuro */
+  --cor-text: black; /* Preto */
+  --cor-back1: #edf2f4; /* Azul claro */
+  --cor-back2: #6a937a; /* Verde Escuro */
+  
+  --md-sys-color-primary: #126ae2;
+  --md-sys-color-on-primary: #FFFFFF;
+  --md-sys-color-primary-container: #edf2f4;
+  --md-sys-color-on-primary-container: #002020;
+  
+  --frequencia: #126ae2;
+  --nota: #126ae2;
+  --prova: #126ae2;
+}
+
+body {
+  margin: 0px;
+  background-color: var(--cor-back1);
+  font-family: "Arimo", sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 15px 30px; 
+}
+
+#menu {
+  cursor: pointer;
+}
+
+#logo {
+  display: flex;
+  align-items: center;
+}
+
+.svg_logo {
+  width: 80px;
+}
+
+.path_logo {
+  fill: var(--cor-click);
+}
+
+main {
+  padding: 10px;
+}
+
+#mensagens {
+  background-color: white;
+  padding: 20px;
+  margin: 10px 20px 20px 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  display: grid;
+  gap: 15px;
+}
+
+#user_name {
+  font-size: 17pt;
+  font-weight: bold;
+}
+
+.mns_box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mns {
+  line-height: 1.4;
+}
+
+.material-symbols-outlined {
+  color: var(--cor-click);
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+
+.icoG {
+  font-size: 30px;
+}
+
+.icoP {
+  font-size: 18px;
+}
+
+.font {
+  font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 14px;
+  color: var(--cor-text)
+}
+
+#menu_aba {
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: white;
+  overflow-x: hidden;
+  transition: 0.5s;
+  z-index: 1;
+  display: none;
+  border-radius: 10px;
+}
+
+#menu_bot {
+  position: relative;
+  padding: 20px;
+  display: block;
+  cursor: pointer;
+  font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 14pt;
+  color: var(--cor-click);
+  transition: 0.5s;
+}
+
+h3 {
+  font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 14px;
+  color: var(--cor-text);
+  padding-left: 5px;
+  padding-right: 5px
+}
+
+p {
+  font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 11px;
+  color: var(--cor-text);
+  line-height: 1.5;
+  orphans: 3;
+  padding-left: 5px;
+  padding-right: 5px
+}
+
+.carousel-container {
+    position: relative;
+    overflow: hidden;
+    background-color: white;
+    border-radius: 10px;
+    margin: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.carousel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.card {
+    min-width: 100%;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.info {
+    padding: 10px
+}
+
+button {
+    position: absolute;
+    top: 30%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+#prevBtn { left: 10px; }
+#nextBtn { right: 10px; }
+
+.titulo_aula {
+  font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 15px;
+  color: var(--cor-text);
+  padding-left: 5px;
+  padding-right: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.p_lable {
+  font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 11px;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.container {
+  position: relative;
+  background-color: white;
+  padding: 15px;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tipo-container {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+}
+
+.tipo_res {
+  padding: 5px 8px;
+  border: 2px solid #007bff;
+  border-radius: 500px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s ease;
+  flex-grow: 1;
+  margin: 5px;
+  text-align: center;
+  background-color: #28a745;
+}
+
+.tipo_tesouraria {
+  padding: 5px 8px;
+  font-size: 18px;
+  height: 22px;
+  border: 2px solid #007bff;
+  border-radius: 500px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s ease;
+  flex-grow: 3;
+  margin: 5px;
+  text-align: center;
+  background-color: #225e89;
+}
+
+.tipo {
+  padding: 5px 8px;
+  border: 2px solid #007bff;
+  border-radius: 500px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s ease;
+  flex-grow: 1;
+  margin: 5px;
+  text-align: center;
+  background-color: var(--frequencia);
+}
+
+.tipo:hover {
+  background-color: #28a745;
+}
+
+.tipo.selected {
+  background-color: #28a745;
+  color: white;
+}
+
+#armarioNumero {
+  display: none;
+  margin: 20px auto 10px;
+  padding: 15px;
+  border-radius: 500px;
+  background-color: var(--frequencia);
+  color: white;
+  font-size: 1.5em;
+  font-weight: bold;
+  width: fit-content;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.4s ease;
+}
+
+#resultado {
+  margin-top: 15px;
+  white-space: pre-line;
+}
+
+/* ÁREA FINANCEIRA */
+#resumoFinanceiro {
+  font-family: "Arimo", sans-serif;
+  font-size: 12px;
+  color: var(--cor-text);
+  padding: 0 5px 10px;
+}
+
+.filtro-container {
+  display: flex;
+  gap: 8px;
+  padding: 0 5px 10px;
+}
+
+.filtro {
+  font-family: "Arimo", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 500px;
+  border: 2px solid var(--cor-click);
+  color: var(--cor-click);
+  cursor: pointer;
+  user-select: none;
+}
+
+.filtro.selected {
+  background-color: var(--cor-click);
+  color: white;
+}
+
+#listaBoletos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.boleto {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 5px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.boleto-info {
+  min-width: 0;
+}
+
+.boleto-desc {
+  font-family: "Arimo", sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--cor-text);
+}
+
+.boleto-venc {
+  font-family: "Arimo", sans-serif;
+  font-size: 11px;
+  color: var(--cor-text);
+}
+
+.boleto-lado {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.boleto-valor {
+  font-family: "Arimo", sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--cor-text);
+}
+
+.status {
+  font-family: "Arimo", sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 500px;
+}
+
+.status-pago { background-color: green; }
+.status-pendente { background-color: #e08a00; }
+.status-vencido { background-color: red; }
+
+.lista-vazia {
+  font-family: "Arimo", sans-serif;
+  font-size: 12px;
+  text-align: center;
+  padding: 15px 0;
+  color: var(--cor-text);
+}
+
+
+/* PAGAMENTO DE BOLETO */
+.btn-pagar {
+  font-family: "Arimo", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+  background-color: var(--cor-click);
+  padding: 5px 14px;
+  border-radius: 500px;
+  cursor: pointer;
+  user-select: none;
+  text-align: center;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 2;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-box {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modal-linha {
+  display: flex;
+  justify-content: space-between;
+  font-family: "Arimo", sans-serif;
+  font-size: 13px;
+  color: var(--cor-text);
+  padding: 6px 5px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.modal-aviso {
+  margin-top: 12px;
+}
+
+.tipo_cancelar {
+  padding: 5px 8px;
+  border: 2px solid #777;
+  border-radius: 500px;
+  cursor: pointer;
+  user-select: none;
+  flex-grow: 1;
+  margin: 5px;
+  text-align: center;
+  background-color: #777;
+}
+
+/* ESTADOS DO FLUXO DE PAGAMENTO - mantém a identidade visual existente */
+#acoesPagamento {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#acoesPagamento > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+}
+
+.btn-imprimir {
+  padding: 5px 12px;
+  border: 2px solid #007bff;
+  border-radius: 500px;
+  cursor: pointer;
+  user-select: none;
+  flex-grow: 1;
+  margin: 5px;
+  text-align: center;
+}
+
+.pagamento-carregando,
+.pagamento-sucesso {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  padding: 24px 10px;
+  font-family: "Arimo", sans-serif;
+  color: var(--cor-text);
+}
+
+.pagamento-carregando span,
+.pagamento-sucesso span:not(.icone-sucesso) {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.spinner-pagamento {
+  width: 42px;
+  height: 42px;
+  border: 5px solid #dce5ee;
+  border-top-color: var(--cor-click);
+  border-radius: 50%;
+  animation: girar-pagamento 0.8s linear infinite;
+}
+
+@keyframes girar-pagamento {
+  to { transform: rotate(360deg); }
+}
+
+.icone-sucesso {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #28a745;
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+@media (max-width: 420px) {
+  .modal-box { margin: 12px; padding: 16px; }
+  #acoesPagamento { justify-content: stretch; }
+}
